@@ -1,12 +1,14 @@
 {
-  "version": 2,
-  "routes": [
-    {
-      "src": "/api/(.*)",
-      "dest": "/api/$1"
+  "projectSettings": {
+    "buildCommand": null,
+    "devCommand": null,
+    "framework": null,
+    "installCommand": "npm install"
+  },
+  "build": {
+    "env": {
+      "CC_SECRET_KEY": "cc_master_2026_secure_key_8x4k",
+      "APP_ID": "cli_a9200a4901b85cef"
     }
-  ],
-  "env": {
-    "APP_ID": "cli_a9200a4901b85cef"
   }
 }

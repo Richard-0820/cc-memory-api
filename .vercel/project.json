@@ -1,0 +1,18 @@
+# CC Memory API - Vercel Deploy Button
+
+name: cc-memory-api
+version: 1.0.0
+
+# 环境变量
+env:
+  CC_SECRET_KEY: cc_master_2026_secure_key_8x4k
+  APP_ID: cli_a9200a4901b85cef
+
+# 构建配置
+build:
+  builder: @vercel/node
+
+# KV 存储配置  
+kv:
+  - name: cc-memory
+    type: @vercel/kv
