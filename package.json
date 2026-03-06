@@ -1,0 +1,16 @@
+{
+  "name": "cc-memory-api",
+  "version": "1.0.0",
+  "description": "CC 记忆云同步 API",
+  "main": "api/memory.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {
+    "@vercel/kv": "^1.0.0"
+  },
+  "devDependencies": {
+    "vercel": "^33.0.0"
+  }
+}
